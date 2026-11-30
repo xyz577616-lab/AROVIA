@@ -1,0 +1,20 @@
+# dependencies (installed by "npm install"; the Docker build does this in its build stage)
+node_modules/
+
+# front-end build output (created by "npm run build" and inside the Docker build)
+dist/
+.docker-sim/
+
+# local environment
+.env
+.env.local
+.env.*.local
+
+# logs
+npm-debug.log*
+*.log
+
+# editor / OS files
+.DS_Store
+.vscode/
+.idea/
